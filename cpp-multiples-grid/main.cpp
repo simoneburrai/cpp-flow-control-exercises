@@ -1,19 +1,3 @@
-
-// 3. La Tabellina "Rettangolare" (Loop Nidificati)
-// Crea un programma che generi una tabella delle moltiplicazioni personalizzata.
-
-// Input: Chiedi all'utente due numeri: righe e colonne.
-
-// Nidificazione: Usa un ciclo for dentro un altro for per stampare una griglia 
-// dove ogni cella contiene il prodotto degli indici (es. riga * colonna).
-
-// Formattazione: Usa \t (tabulazione) per tenere i numeri allineati.
-
-// Condizione speciale: Se il prodotto è un numero perfetto (facoltativo) o semplicemente 
-// se il prodotto supera 50, usa break per interrompere solo la riga corrente 
-// e passare alla successiva.
-
-
 #include <iostream>
 #include <vector>
 #include "../utils.cpp"
@@ -42,8 +26,8 @@ int main(){
             int product = i * j;
 
             if(product > max) {
-                cout << "---\t"; 
-                continue;        
+                cout << "---"; 
+                break;        
             };
 
             cout << product << "\t";
